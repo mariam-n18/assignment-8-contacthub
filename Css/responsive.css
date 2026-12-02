@@ -1,0 +1,715 @@
+/* xsm */
+
+@media (max-width: 575.98px) {
+  /* navbar */
+  .navbar {
+    height: 68px;
+  }
+
+  .navbar .custom-container {
+    width: 100%;
+    max-width: 100%;
+    padding-inline: 16px;
+  }
+
+  .navbar .title,
+  .navbar .btns {
+    gap: 8px;
+  }
+
+  .navbar .title .icon {
+    width: 36px;
+    height: 36px;
+    font-size: 15px;
+    border-radius: 10px;
+  }
+
+  .navbar .title h1 {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  .navbar .btns .addBtnSm {
+    padding: 8px 10px;
+    font-size: 12px;
+    line-height: 18px;
+    border-radius: 10px;
+  }
+
+  .navbar .btns .addBtn i {
+    font-size: 9px;
+  }
+
+  .navbar .btns .profileImage {
+    width: 34px;
+    height: 34px;
+  }
+
+  /* main */
+  .main-container {
+    width: 100%;
+    max-width: 100%;
+    padding: 92px 16px 24px;
+  }
+
+  /* quick-stats */
+  #quick-stats .row {
+    --bs-gutter-x: 12px;
+    --bs-gutter-y: 12px;
+  }
+
+  .stats {
+    padding: 12px;
+    border-radius: 12px;
+  }
+
+  .stats .d-flex {
+    gap: 8px !important;
+  }
+
+  .stats .stats-icon {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    font-size: 12px;
+    border-radius: 10px;
+  }
+
+  .stats .stat-content p.stat-name {
+    font-size: 10px;
+    line-height: 14px;
+    letter-spacing: 0.2px;
+  }
+
+  .stats .stat-content p.stat-counter {
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  /* Add contact modal */
+  .add-contact-dialog {
+    margin: 8px;
+  }
+
+  .add-contact-modal {
+    border-radius: 14px;
+  }
+
+  .add-contact-modal .modal-header {
+    padding: 16px;
+  }
+
+  .add-contact-modal .modal-body {
+    padding: 20px 16px;
+  }
+
+  .add-contact-footer {
+    padding: 0 16px 16px;
+  }
+
+  .contact-options {
+    gap: 16px;
+  }
+
+  /* Content & Sidebar */
+  .content-sidebar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  .content-sidebar .left,
+  .content-sidebar .right {
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Sidebar */
+  .content-sidebar .right {
+    position: static;
+    top: auto;
+    height: auto;
+  }
+
+  .right .fav-sec,
+  .right .emergency-sec {
+    width: 100%;
+    margin-bottom: 16px;
+  }
+
+  /* Contacts: One Column */
+  .contacts-sec #contacts-sec {
+    gap: 12px !important;
+  }
+
+  .contacts-sec .contact-information {
+    flex: 0 0 100%;
+    width: 100%;
+  }
+
+  /* Search */
+  .search {
+    margin-bottom: 20px;
+  }
+
+  .search .title {
+    margin-bottom: 16px;
+  }
+
+  .search h2 {
+    font-size: 23px;
+    line-height: 29px;
+  }
+
+  .search p {
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  /* Contact Cards */
+  .contacts-sec .contact-content {
+    padding: 14px;
+    padding-bottom: 12px;
+  }
+
+  .contacts-sec .contact-content .data {
+    gap: 12px;
+  }
+
+  .contacts-sec .contact-content .f-letter {
+    flex-shrink: 0;
+  }
+
+  .contacts-sec .contact-content .name {
+    min-width: 0;
+  }
+
+  .contact-content .name h3 {
+    font-size: 15px;
+    line-height: 22px;
+  }
+
+  .contact-content .name .phone-num {
+    margin-top: 3px;
+  }
+
+  .contact-content .name .phone-num span.num {
+    font-size: 13px;
+  }
+
+  /* Contact Details */
+  .contact-details {
+    margin-top: 10px;
+  }
+
+  .contact-details .info .text {
+    gap: 8px;
+    margin-bottom: 7px;
+  }
+
+  .contact-details .info .text span.text-det {
+    font-size: 12px;
+    line-height: 18px;
+    overflow-wrap: anywhere;
+  }
+
+  .group {
+    margin-top: 10px;
+  }
+
+  /* Contact Footer */
+  .contact-footer {
+    padding: 9px 12px;
+  }
+
+  /* Sidebar Cards */
+  .fav-sec .head-sec,
+  .emergency-sec .head-sec {
+    padding: 14px 16px;
+  }
+
+  .fav-sec .content-sec,
+  .emergency-sec .content-sec {
+    padding: 10px;
+  }
+
+  .fav-sec .content-sec .fav-contact .contact,
+  .emergency-sec .content-sec .emergency-contact .contact {
+    gap: 10px;
+    padding: 9px;
+  }
+}
+
+/* Sm */
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+  /* navbar */
+  .navbar {
+    height: 72px;
+  }
+
+  .navbar .custom-container {
+    width: 94%;
+    max-width: 94%;
+    padding-inline: 20px;
+  }
+
+  .navbar .title,
+  .navbar .btns {
+    gap: 10px;
+  }
+
+  .navbar .title .icon {
+    width: 40px;
+    height: 40px;
+    font-size: 17px;
+  }
+
+  .navbar .title h1 {
+    font-size: 21px;
+    line-height: 28px;
+  }
+
+  .navbar .btns .addBtnSm {
+    padding: 9px 14px;
+    font-size: 13px;
+  }
+
+  .navbar .btns .profileImage {
+    width: 38px;
+    height: 38px;
+  }
+
+  /* main */
+  .main-container {
+    width: 94%;
+    max-width: 94%;
+    padding: 96px 20px 28px;
+  }
+
+  /* quick-stats */
+  #quick-stats .row {
+    --bs-gutter-x: 16px;
+    --bs-gutter-y: 16px;
+  }
+
+  .stats {
+    padding: 16px;
+    border-radius: 14px;
+  }
+
+  .stats .d-flex {
+    gap: 12px !important;
+  }
+
+  .stats .stats-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    font-size: 14px;
+  }
+
+  .stats .stat-content p.stat-name {
+    font-size: 11px;
+    line-height: 15px;
+  }
+
+  .stats .stat-content p.stat-counter {
+    font-size: 22px;
+    line-height: 28px;
+  }
+
+  /* Content & Sidebar */
+  .content-sidebar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+  }
+
+  .content-sidebar .left,
+  .content-sidebar .right {
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Sidebar */
+  .content-sidebar .right {
+    position: static;
+    top: auto;
+    height: auto;
+  }
+
+  .right .fav-sec,
+  .right .emergency-sec {
+    width: 100%;
+  }
+
+  /* Contacts: Two Columns */
+  .contacts-sec .contact-information {
+    flex: 0 0 calc(50% - 8px);
+    width: calc(50% - 8px);
+    min-width: 0;
+  }
+
+  /* Search */
+  .search {
+    margin-bottom: 20px;
+  }
+
+  .search .title {
+    margin-bottom: 16px;
+  }
+
+  .search h2 {
+    font-size: 24px;
+    line-height: 30px;
+  }
+
+  .search p {
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  /* Contact Content */
+  .contacts-sec .contact-content {
+    padding: 14px 12px 12px;
+  }
+
+  .contacts-sec .contact-content .data {
+    gap: 10px;
+  }
+
+  .contacts-sec .contact-content .f-letter {
+    width: 46px;
+    height: 46px;
+    flex: 0 0 46px;
+    border-radius: 10px;
+    font-size: 15px;
+  }
+
+  .contacts-sec .contact-content .name {
+    min-width: 0;
+    padding-top: 2px;
+  }
+
+  .contact-content .name h3 {
+    font-size: 13px;
+    line-height: 19px;
+  }
+
+  .contact-content .name .phone-num {
+    gap: 5px;
+    margin-top: 3px;
+  }
+
+  .contact-content .name .phone-num .phone-icon {
+    width: 21px;
+    height: 21px;
+    flex: 0 0 21px;
+  }
+
+  .contact-content .name .phone-num span.num {
+    font-size: 11px;
+    line-height: 17px;
+  }
+
+  /* Contact Details */
+  .contact-details {
+    margin-top: 10px;
+  }
+
+  .contact-details .info .text {
+    gap: 7px;
+    margin-bottom: 7px;
+  }
+
+  .contact-details .info .text .icon {
+    width: 24px;
+    height: 24px;
+    flex: 0 0 24px;
+  }
+
+  .contact-details .info .text span.text-det {
+    font-size: 11px;
+    line-height: 17px;
+    overflow-wrap: anywhere;
+  }
+
+  /* Group */
+  .group {
+    margin-top: 10px;
+  }
+
+  .group span {
+    padding: 3px 7px;
+    font-size: 10px;
+    line-height: 15px;
+  }
+
+  /* Contact Footer */
+  .contact-footer {
+    padding: 8px 10px;
+  }
+
+  .contact-footer .footer-action {
+    gap: 4px;
+  }
+
+  .left-footer .content,
+  .right-footer .btns {
+    width: 30px;
+    height: 30px;
+    flex: 0 0 30px;
+    border-radius: 7px;
+    font-size: 12px;
+  }
+
+  /* Sidebar */
+  .fav-sec .head-sec,
+  .emergency-sec .head-sec {
+    padding: 14px 16px;
+  }
+
+  .fav-sec .content-sec,
+  .emergency-sec .content-sec {
+    padding: 10px;
+  }
+
+  .fav-sec .content-sec .fav-contact .contact,
+  .emergency-sec .content-sec .emergency-contact .contact {
+    padding: 9px;
+    gap: 10px;
+  }
+}
+
+/* Md */
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  /* navbar */
+  .navbar .custom-container {
+    width: 94%;
+    max-width: 94%;
+    padding-inline: 24px;
+  }
+
+  .navbar .title,
+  .navbar .btns {
+    gap: 10px;
+  }
+
+  .navbar .title h1 {
+    font-size: 22px;
+  }
+
+  .navbar .btns .addBtnLg {
+    padding: 9px 16px;
+  }
+
+  /* main */
+  .main-container {
+    width: 94%;
+    max-width: 94%;
+    padding: 110px 24px 30px;
+  }
+
+  /* quick-stats */
+  #quick-stats .row {
+    --bs-gutter-x: 16px;
+    --bs-gutter-y: 16px;
+  }
+
+  .stats {
+    padding: 18px;
+  }
+
+  .stats .d-flex {
+    gap: 12px !important;
+  }
+
+  .stats .stats-icon {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+  }
+
+  .stats .stat-content p.stat-name {
+    font-size: 11px;
+  }
+
+  .stats .stat-content p.stat-counter {
+    font-size: 22px;
+    line-height: 30px;
+  }
+
+  /* Content & Sidebar */
+  .content-sidebar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+  }
+
+  .content-sidebar .left,
+  .content-sidebar .right {
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Sidebar */
+  .content-sidebar .right {
+    position: static;
+    top: auto;
+    height: auto;
+  }
+
+  .right .fav-sec,
+  .right .emergency-sec {
+    width: 100%;
+  }
+
+  /* Contacts: Two Columns */
+  .contacts-sec .contact-information {
+    flex: 0 0 calc(50% - 8px);
+    width: calc(50% - 8px);
+    min-width: 0;
+  }
+
+  /* Search */
+  .search {
+    margin-bottom: 20px;
+  }
+
+  .search .title {
+    margin-bottom: 16px;
+  }
+
+  .search h2 {
+    font-size: 26px;
+    line-height: 32px;
+  }
+
+  .search p {
+    font-size: 13px;
+    line-height: 19px;
+  }
+
+  /* Contact Cards */
+  .contacts-sec .contact-content {
+    padding: 16px 14px 12px;
+  }
+
+  .contacts-sec .contact-content .data {
+    gap: 12px;
+  }
+
+  .contacts-sec .contact-content .f-letter {
+    width: 52px;
+    height: 52px;
+    flex: 0 0 52px;
+    font-size: 17px;
+  }
+
+  .contacts-sec .contact-content .name {
+    min-width: 0;
+  }
+
+  .contact-content .name h3 {
+    font-size: 15px;
+    line-height: 22px;
+  }
+
+  .contact-content .name .phone-num span.num {
+    font-size: 13px;
+  }
+
+  /* Contact Details */
+  .contact-details {
+    margin-top: 10px;
+  }
+
+  .contact-details .info .text span.text-det {
+    font-size: 13px;
+    line-height: 19px;
+    overflow-wrap: anywhere;
+  }
+
+  /* Contact Footer */
+  .contact-footer {
+    padding: 9px 12px;
+  }
+
+  /* Sidebar */
+  .fav-sec .head-sec,
+  .emergency-sec .head-sec {
+    padding: 16px 18px;
+  }
+}
+
+/* L */
+
+@media (min-width: 992px) {
+  /* navbar */
+  .navbar .custom-container {
+    width: 94.745%;
+    max-width: 94.745%;
+    padding-inline: 32px;
+  }
+
+  /* main */
+  .main-container {
+    width: 94.745%;
+    max-width: 94.745%;
+    padding: 112px 32px 32px;
+  }
+
+  /* quick-stats */
+  #quick-stats .row {
+    --bs-gutter-x: 16px;
+    --bs-gutter-y: 16px;
+  }
+
+  .stats {
+    padding: 20px;
+  }
+}
+
+/* Large: 992px - 1199.98px                 */
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  /* Content & Sidebar */
+  .content-sidebar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 28px;
+  }
+
+  .content-sidebar .left,
+  .content-sidebar .right {
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Sidebar */
+  .content-sidebar .right {
+    position: static;
+    top: auto;
+    height: auto;
+  }
+
+  .right .fav-sec,
+  .right .emergency-sec {
+    width: 100%;
+  }
+
+  /* Contacts: Two Columns */
+  .contacts-sec .contact-information {
+    flex: 0 0 calc(50% - 8px);
+    width: calc(50% - 8px);
+    min-width: 0;
+  }
+
+  /* Search */
+  .search h2 {
+    font-size: 28px;
+    line-height: 34px;
+  }
+}
